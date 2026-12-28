@@ -159,7 +159,7 @@ async def get_weather_forecast_content_israel() -> str:
         await page.wait_for_timeout(1000)
         result += day_section(await read_lines(), title)
 
-        columns = "Hourly columns: temperature, rain (mm), humidity (%), wind speed, wind gusts"
+    columns = "Hourly columns: temperature, rain (mm), humidity (%), wind speed, wind gusts"
     return (columns + "\n" + "\n".join(result))[:8000]
 
 
